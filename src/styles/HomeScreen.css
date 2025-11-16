@@ -1,0 +1,62 @@
+.home-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 40px;
+}
+
+.worlds-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.world-card {
+  background-color: #f0f0f0;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  font-size: 2rem;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.world-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.parent-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 2.5rem;
+  cursor: pointer;
+}
+
+/* Basic responsiveness for smaller screens */
+@media (max-width: 768px) {
+  .worlds-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .title {
+    font-size: 2.5rem;
+  }
+  .world-card {
+    padding: 30px;
+    font-size: 1.5rem;
+  }
+}

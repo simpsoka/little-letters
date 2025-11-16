@@ -1,0 +1,27 @@
+.picture-to-letter-game .prompt {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.picture-to-letter-game .picture-container {
+  margin-bottom: 40px;
+  width: 300px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 5px solid #ccc;
+  border-radius: 20px;
+}
+
+.picture-to-letter-game .picture-container svg {
+  width: 80%;
+  height: 80%;
+}
+
+.picture-to-letter-game .letter-tiles-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}

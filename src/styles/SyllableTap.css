@@ -1,0 +1,43 @@
+.syllable-tap-game .prompt {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.syllable-tap-game .picture-container {
+  margin-bottom: 40px;
+  width: 300px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 5px solid #ccc;
+  border-radius: 20px;
+}
+
+.syllable-tap-game .picture-container svg {
+  width: 90%;
+  height: 90%;
+}
+
+.syllable-tap-game .dots-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.syllable-tap-game .dot {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.syllable-tap-game .dot.tapped {
+  background-color: #ffc107;
+}
+
+.syllable-tap-game .dot.feedback {
+  animation: pulse 0.4s;
+}

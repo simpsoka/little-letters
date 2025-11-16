@@ -1,0 +1,44 @@
+.progress-screen {
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+
+.progress-screen h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.world-progress {
+  margin-bottom: 30px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.world-progress h2 {
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.game-progress-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.game-name {
+  font-weight: bold;
+}
+
+.accuracy {
+  color: #333;
+}
+
+.last-played {
+  color: #777;
+  font-size: 1rem;
+}
