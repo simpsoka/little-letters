@@ -1,0 +1,18 @@
+.replay-audio-button {
+  background: none;
+  border: 2px solid #00796b;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #00796b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.replay-audio-button:hover {
+  background-color: #e0f7fa;
+}
