@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+Icon
+._*
+
+# Node and Vite
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.local
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.log
+
+# General temporary files
+*.tmp
+*.cache
